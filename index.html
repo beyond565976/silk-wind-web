@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>染风竹架 · Silk Wind</title>
+  <style>
+#splash { position:fixed; inset:0; z-index:9999; display:grid; place-content:center; gap:12px;
+  text-align:center; background:radial-gradient(circle at center,#ffe5a725,transparent 65%),#314d48;
+  color:#ffe5a7; font:15px system-ui,sans-serif; letter-spacing:.1em }
+#splash strong { font: bold 32px serif; letter-spacing:.18em }
+#splash::before { content:"≋"; font-size:44px }
+</style>
+  <script type="module" crossorigin src="/silk-wind-web/assets/index-DAioVefR.js"></script>
+  <link rel="stylesheet" crossorigin href="/silk-wind-web/assets/index-BYBS3kfV.css">
+</head>
+  <body>
+<div id="splash" role="status"><strong>染风竹架</strong><span>加载中 · 正在挂起素绸…</span></div>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <header class="hud-top-left">
+        <div class="title-card">
+          <div class="title-mark" aria-hidden="true">
+            <span class="mark-swatch mark-indigo"></span>
+            <span class="mark-swatch mark-jade"></span>
+            <span class="mark-swatch mark-gold"></span>
+          </div>
+          <div class="title-text">
+            <h1>染风竹架</h1>
+            <p>Silk Wind · 山涧染坊微缩箱庭</p>
+          </div>
+        </div>
+        <div class="trace-pills" aria-label="染迹观察">
+          <span class="trace-pill" id="pill-gradient" title="关挡风板半浸形成整齐渐变">
+            <i class="dot"></i>整齐渐变
+          </span>
+          <span class="trace-pill" id="pill-green" title="开风快提蓝湿绸碰黄绸染绿">
+            <i class="dot"></i>借风染绿
+          </span>
+          <span class="trace-pill" id="pill-backlit" title="绕到逆光背面看叠透隐纹">
+            <i class="dot"></i>逆光隐纹
+          </span>
+        </div>
+      </header>
+
+      <nav class="hud-top-right" aria-label="视角与控制">
+        <div class="pill-group">
+          <button class="ui-pill active" data-cam="overview">全景</button>
+          <button class="ui-pill" data-cam="closeup">近看染迹</button>
+          <button class="ui-pill" data-cam="backlit">逆光背面</button>
+        </div>
+        <button class="ui-pill icon-pill" id="btn-reset" title="重漂素绸，重新体验">重漂素绸</button>
+        <button class="ui-pill icon-pill" id="btn-audio" title="切换环境音">静音</button>
+      </nav>
+
+      <div class="hud-bottom">
+        <div class="status-toast" id="status-toast">轻拖竹架滑轮控浸深，快提借风让蓝黄相触染绿</div>
+        <div class="bottom-bar">
+          <button class="action-chip wind-on" id="btn-wind">
+            <span class="chip-dot"></span>
+            <span id="wind-label">挡风板：开（山风拂绸）</span>
+          </button>
+          <span class="hint-text">左键拖滑轮控浸深与提速 · 空白处旋转 · 滚轮缩放</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
